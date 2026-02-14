@@ -1,0 +1,24 @@
+allprojects {
+    group = "com.github.killycurly"
+    version = project.findProperty("projectVersion") ?: "1.0.0"
+
+    repositories {
+        mavenCentral()
+        mavenLocal()
+        maven { url = "https://jitpack.io" }
+    }
+}
+
+subprojects {
+    apply plugin: "java"
+
+    java {
+        toolchain {
+            languageVersion = JavaLanguageVersion.of(17)
+        }
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = "UTF-8"
+    }
+}

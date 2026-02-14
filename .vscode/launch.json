@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run libGDX (LWJGL3)",
+      "request": "launch",
+      "mainClass": "com.github.killycurly.mystic.lwjgl3.Lwjgl3Launcher",
+      "projectName": "lwjgl3",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
